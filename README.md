@@ -3,7 +3,7 @@
 > An NLP-powered web application that analyzes airline-related tweets and classifies sentiment using heuristic rules, VADER, or a trained TF-IDF machine-learning model.
 
 
-![Streamlit](http://localhost:8501/)
+![Streamlit](http://localhost:8501/)http://localhost:8501/
 
 ---
 
